@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: ayufinders-mongo
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+      MONGO_INITDB_DATABASE: ayufinders-jobs
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - ayufinders-network
+
+  app:
+    build: .
+    container_name: ayufinders-app
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: production
+      MONGO_URI: mongodb://admin:password@mongodb:27017/ayufinders-jobs?authSource=admin
+      PORT: 5000
+    depends_on:
+      - mongodb
+    networks:
+      - ayufinders-network
+    volumes:
+      - ./.env:/app/.env
+
+volumes:
+  mongodb_data:
+
+networks:
+  ayufinders-network:
+    driver: bridge

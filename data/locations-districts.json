@@ -1,0 +1,102 @@
+[
+  {
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow"
+  },
+  {
+    "country": "India",
+    "state": "Uttar Pradesh", 
+    "district": "Kanpur"
+  },
+  {
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi"
+  },
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "district": "Mumbai"
+  },
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "district": "Pune"
+  },
+  {
+    "country": "India",
+    "state": "Maharashtra",
+    "district": "Nashik"
+  },
+  {
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bangalore"
+  },
+  {
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysore"
+  },
+  {
+    "country": "India",
+    "state": "Tamil Nadu",
+    "district": "Chennai"
+  },
+  {
+    "country": "India",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore"
+  },
+  {
+    "country": "India",
+    "state": "Gujarat",
+    "district": "Ahmedabad"
+  },
+  {
+    "country": "India",
+    "state": "Gujarat",
+    "district": "Surat"
+  },
+  {
+    "country": "India",
+    "state": "Rajasthan",
+    "district": "Jaipur"
+  },
+  {
+    "country": "India",
+    "state": "Rajasthan",
+    "district": "Jodhpur"
+  },
+  {
+    "country": "India",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram"
+  },
+  {
+    "country": "India",
+    "state": "Kerala",
+    "district": "Kochi"
+  },
+  {
+    "country": "India",
+    "state": "West Bengal",
+    "district": "Kolkata"
+  },
+  {
+    "country": "India",
+    "state": "Delhi",
+    "district": "New Delhi"
+  },
+  {
+    "country": "India",
+    "state": "Haryana",
+    "district": "Gurgaon"
+  },
+  {
+    "country": "India",
+    "state": "Punjab",
+    "district": "Amritsar"
+  }
+]
